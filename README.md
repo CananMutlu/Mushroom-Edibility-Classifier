@@ -26,8 +26,37 @@ The following supervised learning models were tested using 10-fold cross-validat
 
 ## 🔧 Technologies & Tools
 * **Languages:** Python
-* **Libraries:** Scikit-learn, Pandas, NumPy
+* **Libraries:** Scikit-learn, mlxtend, Pandas, NumPy, Matplotlib, Seaborn
 * **Environment:** Jupyter Notebook / WEKA
+
+## 📈 Results
+<p align="center">
+  <img src="results/accuracy_grafik.png" width="48%" alt="Accuracy comparison">
+  <img src="results/tum_metrikler_grafik.png" width="48%" alt="All metrics comparison">
+</p>
+<p align="center">
+  <img src="results/confusion_matrix.png" width="48%" alt="Confusion matrix">
+  <img src="results/feature_importance.png" width="48%" alt="Feature importance">
+</p>
+<p align="center">
+  <img src="results/sfs_sbs_karsilastirma.png" width="70%" alt="SFS vs SBS feature selection">
+</p>
+
+## 📁 Project Structure
+```
+├── mantar_projesi.ipynb   # Main notebook: preprocessing, training, evaluation
+├── data/
+│   └── mushrooms.csv      # UCI Mushroom dataset
+├── results/               # Generated charts and metric tables (.png, .csv)
+└── report/                # Project report and presentation
+```
+
+## ▶️ How to Run
+```bash
+pip install pandas numpy scikit-learn mlxtend matplotlib seaborn jupyter
+jupyter notebook mantar_projesi.ipynb
+```
+Run the notebook from the repository root; outputs are saved to `results/`.
 
 ## 👩‍💻 Authors
 * Canan Mutlu
