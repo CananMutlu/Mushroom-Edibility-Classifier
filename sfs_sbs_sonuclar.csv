@@ -1,0 +1,8 @@
+,Tüm Özellikler (22),SFS (10 özellik),SBS (10 özellik)
+Decision Tree,1.0,1.0,1.0
+Random Forest,1.0,1.0,1.0
+AdaBoost,0.9932,0.9926,0.9908
+KNN,0.9963,0.9951,0.9908
+SVM,0.9914,0.9865,0.9766
+Naive Bayes,0.9028,0.9182,0.8898
+Logistic Regression,0.9538,0.9434,0.9262
